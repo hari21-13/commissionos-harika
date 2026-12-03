@@ -20,7 +20,7 @@ const config = {
     /\/$/,
     "",
   ),
-  jwtSecret: env.JWT_SECRET || "dev-only-insecure-secret",
+  jwtSecret: env.JWT_SECRET || "d2ee274046d1d49cda25a8adc43bf8d4516c8989a1e9ab85501668baf7ba2614",
   jwtExpiresIn: env.JWT_EXPIRES_IN || "7d",
   admin: {
     name: env.ADMIN_NAME || "Administrator",
